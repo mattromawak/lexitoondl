@@ -6,7 +6,7 @@ import {
     Sparkles,
 } from "lucide-react";
 
-const APK_URL = "https://github.com/mattromawak/lexitoondl/releases/download/v1.0.1/lexitoon.apk";
+const APK_URL = "https://github.com/mattromawak/lexitoondl/releases/latest/download/lexitoon.apk";
 
 export default function DownloadPage() {
 
